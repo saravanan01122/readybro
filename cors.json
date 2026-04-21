@@ -1,0 +1,24 @@
+[
+  {
+    "origin": [
+      "https://readybro.net",
+      "https://www.readybro.net",
+      "https://ready-bro-b158a.web.app",
+      "https://ready-bro-b158a.firebaseapp.com",
+      "https://admin.readybro.net",
+      "https://adminbro-admin.web.app",
+      "https://adminbro-990c5.web.app",
+      "https://engineerbro-990c5.web.app",
+      "https://engineerbro-990c5.firebaseapp.com",
+      "http://localhost:*",
+      "http://127.0.0.1:*"
+    ],
+    "method": ["GET", "HEAD", "PUT", "POST", "DELETE"],
+    "maxAgeSeconds": 3600,
+    "responseHeader": [
+      "Content-Type",
+      "Access-Control-Allow-Origin",
+      "x-goog-resumable"
+    ]
+  }
+]
